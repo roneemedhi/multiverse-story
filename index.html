@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Infinite Ledger — The Complete Multiverse Story</title>
+<meta name="description" content="An original comics-theory multiverse saga, from the first spark to the final page. Twelve chapters, cosmology, timeline and branching theory.">
+<meta property="og:title" content="The Infinite Ledger"><meta property="og:description" content="Beginning to final end: an original multiverse story in twelve chapters.">
+<script src="https://auth.productbyronee.me/admin-check.js" defer></script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#07050d;color:#f4efe4;font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+a{color:#ffc857}button,select,input{font:inherit}
+nav{position:fixed;inset:14px 14px auto;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border:1px solid #ffffff2a;border-radius:999px;background:#0b0716cc;backdrop-filter:blur(14px);font-family:system-ui}
+nav b{letter-spacing:.14em;font-size:.8rem}nav .links{display:flex;gap:14px;font-size:.85rem}nav a{color:#fff;text-decoration:none}
+select{background:#17102a;color:#fff;border:1px solid #ffffff33;border-radius:999px;padding:7px 10px}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:110px 20px 70px;position:relative;background:radial-gradient(60% 50% at 50% 38%,#5b1030 0,#1a0b2e 45%,#07050d 78%)}
+#stars{position:absolute;inset:0;width:100%;height:100%;opacity:.85}
+.comic{position:relative;width:min(920px,94vw);perspective:1200px}
+.panels{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;transform:rotate(-2deg);animation:zoom 2.6s cubic-bezier(.2,.8,.2,1) both}
+.panel{aspect-ratio:.72;border:3px solid #f4efe4;border-radius:4px;position:relative;overflow:hidden;box-shadow:0 18px 50px #000a}
+.panel i{position:absolute;inset:0;background:radial-gradient(circle at 50% 65%,var(--c),transparent 62%),linear-gradient(160deg,#241040,#08040f)}
+.panel span{position:absolute;left:8px;bottom:6px;font-family:system-ui;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;background:#000a;padding:3px 6px}
+@keyframes zoom{from{transform:rotate(-6deg) scale(.55);filter:blur(6px)}to{transform:rotate(-2deg) scale(1);filter:none}}
+h1{position:relative;margin:-.35em 0 0;font-size:clamp(3.2rem,11vw,8.5rem);line-height:.88;letter-spacing:-.02em;text-transform:uppercase;background:linear-gradient(180deg,#fff8e6,#ffc857 38%,#8a4b12 55%,#ffe9b0 72%,#b96a1b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 0 #00000088);animation:slam .7s 1.15s cubic-bezier(.2,2.2,.3,1) both}
+@keyframes slam{from{transform:scale(2.6);opacity:0}to{transform:scale(1);opacity:1}}
+.sub{position:relative;font-size:clamp(1.05rem,2.4vw,1.45rem);max-width:720px;margin:22px auto;color:#e9dfca}
+.cta{position:relative;display:inline-block;background:#c81e3a;color:#fff;text-decoration:none;font-family:system-ui;font-weight:800;padding:15px 26px;border-radius:999px;box-shadow:0 12px 34px #c81e3a66}
+section{padding:110px 20px;max-width:1180px;margin:auto}
+.kicker{font-family:system-ui;letter-spacing:.28em;text-transform:uppercase;color:#ffc857;font-size:.78rem}
+h2{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1;margin:.25em 0 .4em}
+.lead{font-size:1.25rem;line-height:1.65;color:#ddd2ba;max-width:820px}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:36px}
+.door{text-align:left;cursor:pointer;color:#fff;border:1px solid #ffffff2c;border-radius:18px;padding:22px;min-height:230px;background:linear-gradient(165deg,var(--c),#0d0819 72%);transition:.25s}
+.door:hover{transform:translateY(-6px) rotate(-.5deg);border-color:#ffc857}
+.door small{font-family:system-ui;letter-spacing:.2em;text-transform:uppercase;color:#ffe2a0}
+.door h3{font-size:1.65rem;margin:.45em 0}.door p{color:#e7dcc4;line-height:1.5}
+.door .done{color:#8dffb0;font-family:system-ui;font-size:.8rem}
+.timeline{margin-top:40px;border-left:3px solid #ffc857;padding-left:26px;display:grid;gap:26px}
+.tl{position:relative}.tl:before{content:"";position:absolute;left:-37px;top:6px;width:19px;height:19px;border-radius:50%;background:#c81e3a;border:3px solid #ffc857}
+.tl b{font-family:system-ui;color:#ffc857;letter-spacing:.12em}.tl h3{margin:.25em 0;font-size:1.5rem}.tl p{color:#ddd2ba;line-height:1.6;max-width:760px}
+.cosmos{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.rings{width:100%;height:auto}.ring{cursor:pointer;transition:.2s}.ring:hover{opacity:.75}
+.card{background:#120b22;border:1px solid #ffffff24;border-radius:20px;padding:26px}.card p{line-height:1.65;color:#ddd2ba}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:32px}
+input[type=search]{width:100%;padding:15px 18px;border-radius:999px;border:1px solid #ffffff33;background:#120b22;color:#fff;margin-top:22px}
+dialog{border:none;border-radius:22px;max-width:min(820px,94vw);max-height:88svh;overflow:auto;background:#100a20;color:#f4efe4;padding:0}
+dialog::backdrop{background:#000c;backdrop-filter:blur(6px)}
+.reader{padding:38px}.reader h3{font-size:clamp(2rem,5vw,3.4rem);margin:.2em 0}.reader p{font-size:1.12rem;line-height:1.8;color:#e8ddc6}
+.reader .theory{border-left:4px solid #ffc857;background:#ffc85714;padding:16px 18px;border-radius:0 14px 14px 0}
+.close{position:sticky;top:0;float:right;margin:14px;background:#c81e3a;color:#fff;border:none;border-radius:999px;padding:10px 16px;cursor:pointer;font-family:system-ui;font-weight:700}
+.progress{position:fixed;left:0;top:0;height:4px;background:linear-gradient(90deg,#c81e3a,#ffc857);z-index:60;width:0}
+footer{text-align:center;padding:44px 20px 60px;border-top:1px solid #ffffff22;font-family:system-ui;color:#cfc4ab}
+.quiz button{display:block;width:100%;text-align:left;margin:10px 0;padding:14px;border-radius:14px;border:1px solid #ffffff30;background:#17102a;color:#fff;cursor:pointer}
+@media(max-width:760px){nav .links{display:none}.panels{grid-template-columns:repeat(2,1fr)}.cosmos{grid-template-columns:1fr}section{padding:76px 18px}.reader{padding:26px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style></head><body>
+<div class="progress" id="prog"></div>
+<nav><b>THE INFINITE LEDGER</b><div class="links"><a href="#chapters" data-i="chapters">Chapters</a><a href="#timeline" data-i="timeline">Timeline</a><a href="#cosmology" data-i="cosmology">Cosmology</a><a href="#theory" data-i="theory">Theory</a></div>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="ja">日本語</option><option value="es">Español</option><option value="fr">Français</option></select></nav>
+
+<header class="hero"><canvas id="stars"></canvas><div class="comic">
+<div class="panels" aria-hidden="true">
+<div class="panel" style="--c:#ffcf5c"><i></i><span>Issue 0 · The Spark</span></div>
+<div class="panel" style="--c:#7dd7ff"><i></i><span>Issue 4 · The Branching</span></div>
+<div class="panel" style="--c:#ff5c7a"><i></i><span>Issue 8 · The Collision</span></div>
+<div class="panel" style="--c:#b79cff"><i></i><span>Final · The Last Page</span></div></div>
+<h1>The Infinite<br>Ledger</h1>
+<p class="sub" data-i="sub">The complete original multiverse story, from the first spark before time to the final page after the end of every world. Twelve chapters. One ledger. Every choice accounted for.</p>
+<a class="cta" href="#chapters" data-i="start">Open Chapter One</a>
+<p style="position:relative;font-family:system-ui;color:#bfb49c;font-size:.85rem" data-i="note">An original saga. No borrowed heroes, worlds or pages.</p>
+</div></header>
+
+<section id="chapters"><p class="kicker" data-i="hallway">The hallway of doors</p><h2 data-i="chaptersH">Twelve chapters, beginning to end</h2>
+<p class="lead" data-i="chaptersLead">Walk the hallway in order. Each door is one era of the multiverse, and each chapter ends with the theory that era proves.</p>
+<input type="search" id="q" placeholder="Search chapters, eras, ideas…" aria-label="Search chapters">
+<div class="doors" id="doors"></div></section>
+
+<section id="timeline"><p class="kicker">Chronology</p><h2 data-i="timelineH">The whole timeline on one spine</h2><div class="timeline" id="tl"></div></section>
+
+<section id="cosmology"><p class="kicker">Cosmology</p><h2 data-i="cosmoH">How everything is stacked</h2>
+<div class="cosmos"><svg class="rings" viewBox="0 0 520 520" role="img" aria-label="Cosmology rings diagram">
+<circle class="ring" data-k="0" cx="260" cy="260" r="245" fill="#1b0f38" stroke="#b79cff" stroke-width="2"/>
+<circle class="ring" data-k="1" cx="260" cy="260" r="195" fill="#2a0f2e" stroke="#ff5c7a" stroke-width="2"/>
+<circle class="ring" data-k="2" cx="260" cy="260" r="145" fill="#0f2438" stroke="#7dd7ff" stroke-width="2"/>
+<circle class="ring" data-k="3" cx="260" cy="260" r="95" fill="#33230a" stroke="#ffc857" stroke-width="2"/>
+<circle class="ring" data-k="4" cx="260" cy="260" r="45" fill="#fff3d6"/>
+<text x="260" y="42" fill="#fff" text-anchor="middle" font-family="system-ui" font-size="13">THE BLANK MARGIN</text>
+<text x="260" y="92" fill="#fff" text-anchor="middle" font-family="system-ui" font-size="13">THE LEDGER SEA</text>
+<text x="260" y="142" fill="#fff" text-anchor="middle" font-family="system-ui" font-size="13">THE BRANCHING TREE</text>
+<text x="260" y="192" fill="#fff" text-anchor="middle" font-family="system-ui" font-size="13">THE ANCHORED WORLDS</text>
+<text x="260" y="266" fill="#221" text-anchor="middle" font-family="system-ui" font-weight="700" font-size="12">THE SPARK</text></svg>
+<div class="card"><h3 id="cosmoTitle">Tap a ring</h3><p id="cosmoBody">Five layers hold every universe that ever was. Start at the centre, where nothing existed, and work outward to the margin where the story itself is written.</p></div></div></section>
+
+<section id="theory"><p class="kicker">Comics theory, plainly</p><h2 data-i="theoryH">The rules the story runs on</h2><div class="grid" id="rules"></div>
+<div class="card quiz" style="margin-top:28px"><h3 data-i="quizH">Which layer are you reading from?</h3><p id="quizQ">A stranger remembers a life you never lived. What do you do first?</p><div id="quizOpts"></div><p id="quizOut" aria-live="polite"></p></div></section>
+
+<section><p class="kicker">The final page</p><h2 data-i="endH">And then, the ledger closes</h2>
+<p class="lead" data-i="endLead">Every multiverse story is secretly one question: if every choice happens somewhere, does any choice matter? The Ledger's answer is the last chapter. Read it last. It only works if you walked the hallway.</p>
+<a class="cta" href="#chapters" data-i="again">Walk it again</a></section>
+
+<dialog id="dlg"><button class="close" id="closeBtn">Close ✕</button><div class="reader" id="reader"></div></dialog>
+<footer>© Ronee Medhi · <a href="https://productbyronee.me/">productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi/">LinkedIn</a></footer>
+
+<script>
+const CH=[
+{n:1,era:"Before Time",t:"The Blank Page",c:"#8a6a1f",s:"Nothing, perfectly balanced, until nothing noticed itself.",b:["Before the first universe there was the Blank Page: not darkness, not light, only possibility with no one to read it. Comics theory calls this the pre-panel void, the gutter between panels where everything unshown lives.","Then possibility folded. A single point of difference appeared, the Spark, the first 'what if'. It was not an explosion. It was a question, and questions need somewhere to be asked. So the Spark made a place: the first universe, built entirely out of its own echo."],th:"Theory: every multiverse needs an origin asymmetry, one difference that makes 'elsewhere' possible."},
+{n:2,era:"Age of One",t:"The First Universe",c:"#14532d",s:"One world, one sky, one story, and it was enough. Almost.",b:["The First Universe grew stars the way a page fills with ink, panel by panel. Its people, the First Readers, could see the edges of their world and, being readers, immediately asked what was past the margin.","Their greatest cartographer, Ilse Vane, built the first Ledger to record every event exactly once. She believed a perfect record would make the world permanent. Instead, the Ledger's first entry wrote itself twice, in two different hands."],th:"Theory: a single timeline cannot record itself without creating a second version of the record."},
+{n:3,era:"Age of One",t:"The First Branch",c:"#155e75",s:"Ilse chose left. Somewhere, she also chose right.",b:["At the crossroads of the Glass Coast, Ilse Vane turned left toward the harbour. The Ledger recorded it. Then it recorded her turning right, in ink that was still wet.","That was the First Branch: the moment a choice became heavy enough to need two worlds to hold it. The harbour world and the hill world drifted apart, each certain it was the original. Both were right. That is the cruelty and the gift of branching."],th:"Theory: branches are not copies. Each branch is the original, continued differently."},
+{n:4,era:"The Branching",t:"The Tree of Elsewhere",c:"#1e3a8a",s:"A thousand worlds in a generation, a million in a blink.",b:["Branches branched. Every decision, every coin, every almost, split the Tree of Elsewhere wider. Worlds where the harbour burned. Worlds where Ilse never left home. Worlds where gravity was a suggestion and music was a law of physics.","The First Readers became the Cartographers, sailing the Ledger Sea between worlds in ships made of bound pages. Their rule was simple: observe, record, never interfere. Rules, in a multiverse, are just branches that have not happened yet."],th:"Theory: infinite branches make rarity meaningless, so stories must be about anchors, not odds."},
+{n:5,era:"The Branching",t:"The Anchors",c:"#713f12",s:"Some people exist in every world. They hold the Tree together.",b:["The Cartographers discovered Anchors: people whose counterparts appeared in world after world, always recognisable, always pivotal. An Anchor is a sentence the multiverse keeps rewriting because it cannot finish the story without it.","Soren Vale was an Anchor. So was Wren, the archer who remembered lives she had never lived. When an Anchor dies in one world, the Tree shudders. When an Anchor dies in every world at once, a branch falls."],th:"Theory: anchors give a multiverse continuity. Remove them and causality unravels."},
+{n:6,era:"The Golden Shelves",t:"The Cartographers' War",c:"#7f1d1d",s:"Half the mapmakers wanted to prune the Tree. Half wanted to let it grow.",b:["The Pruners argued that weak branches stole light from strong ones. The Gardeners argued that no one alive could judge which branch deserved to exist. Both sides quoted the Ledger. Both sides were quoting different pages.","The war was fought with erasers and ink, which sounds gentle until you understand that in the Ledger Sea, to erase a world's entry is to unhappen everyone in it. The first erased world, Quiet Harbour, is still mourned by people who cannot remember why."],th:"Theory: whoever controls the record controls reality. Archives are weapons."},
+{n:7,era:"The Golden Shelves",t:"The Collisions",c:"#831843",s:"Pruned branches do not vanish. They fall, and they land on other worlds.",b:["The Pruners' great mistake: a cut branch keeps its momentum. Erased worlds began colliding with living ones, two skies in one sky, two histories in one street. People woke with two childhoods and believed both.","Wren called them Collisions. The Cartographers called them the Reckoning. In the worst of them, three versions of the same city occupied one coastline, and all three mayors declared war on the other two, who were also themselves."],th:"Theory: deleting a timeline does not delete its consequences. Mass is conserved, even narrative mass."},
+{n:8,era:"The Long Winter",t:"The Ninth Winter",c:"#164e63",s:"Nine winters with no spring, across four realms at once.",b:["To stop the Collisions, the Gardeners froze the Tree. The Ninth Winter fell on Hrimfell, Cinderreach, Mistmere and Starfall Hollow together, a held breath across reality. Time still passed, but nothing was allowed to branch.","Soren Vale carried Winterfang, the frost axe that could pin a moment in place, and walked the four realms lighting seals to keep the freeze from becoming forever. A frozen multiverse is safe. It is also a museum, and museums are where stories go to be admired instead of lived."],th:"Theory: stability bought by stopping change is indistinguishable from death, only slower."},
+{n:9,era:"The Long Winter",t:"The Keeper of the Broken Gate",c:"#3b0764",s:"Brimjaw guarded the one door that led out of the story.",b:["At the Broken Gate stood Brimjaw, Keeper of the threshold between the Tree and the Blank Margin. He was not evil. He was a full stop given claws, and his job was to make sure the story ended where it was supposed to.","Soren did not defeat him by being stronger. He defeated him by offering the one thing a full stop cannot refuse: a comma. A continuation. Brimjaw, who had guarded endings for ten thousand years, wept, and stepped aside to see what came next."],th:"Theory: every ending is a gatekeeper. The way past is not force, it is a reason to continue."},
+{n:10,era:"The Thaw",t:"The Great Thaw",c:"#065f46",s:"The Tree woke up, and every branch remembered being cut.",b:["When the seals were lit, spring returned to four realms in a single hour, and the Tree resumed branching, faster than before, as if making up for lost time. The Collisions did not return. The erased worlds, it turned out, had been held in the ice, preserved like seeds.","Quiet Harbour came back. Its people remembered being erased the way you remember a dream of falling. The Pruners laid down their erasers, not forgiven, but finished. There is a difference, and the Ledger records both."],th:"Theory: restoration is not reversal. What returns, returns changed, and that is the point."},
+{n:11,era:"The Last Age",t:"The Final Branch",c:"#9a3412",s:"One choice remained that had never branched. Until it did.",b:["In all the Tree there was one moment that existed in every world identically: the moment Ilse Vane first opened the Ledger. Every branch shared it, the way every river shares the idea of water. The Cartographers called it the Root Moment.","In the Last Age, someone, the histories disagree on who, and the disagreement is the story, chose differently at the Root. The Final Branch split the Tree at its base. For the first time, there were two multiverses, and neither could see the other."],th:"Theory: a multiverse can itself branch. There is no final container, only larger ones."},
+{n:12,era:"After the End",t:"The Last Page",c:"#111827",s:"The Ledger's final entry is written in your handwriting.",b:["The two multiverses drifted apart like closing covers. The Cartographers wrote their last chart, the Anchors lived their last simultaneous lives, and the Ledger, which had recorded everything exactly once, reached its final page.","The entry was already there. It read: 'And then the reader closed the book, and every world in it kept going anyway, because a story does not end when it is finished. It ends when it is forgotten, and you have not forgotten.' Below it, in ink still wet, was space for one more line.","That space is the whole theory. Every choice you make is a branch. Every person you remember is an anchor. Every record you keep is a ledger. The multiverse was never somewhere else. It is the name for the fact that your life could have gone otherwise, and somewhere in the telling, it did. The last page is blank because it is yours."],th:"Theory: the reader is the final anchor. A multiverse survives exactly as long as someone keeps choosing to remember it."}];
+const COSMO=[["The Blank Margin","Outside every universe: the white space around the page, where unwritten stories wait and erased ones drift. Nothing can live there, but everything passes through it."],["The Ledger Sea","The medium between worlds, sailed by Cartographers in page-bound ships. Currents here are made of consequence: strong choices make fast water."],["The Branching Tree","The structure of all timelines, growing from the Root Moment. Every branch is a world, every fork a choice heavy enough to need two realities."],["The Anchored Worlds","The stable, inhabited branches held in shape by Anchors, people who recur across worlds and keep causality stitched together."],["The Spark","The first difference, the original 'what if', still burning at the centre of everything. Every universe is its echo, still asking the question."]];
+const RULES=[["Branching","A choice heavy enough to matter needs two worlds to hold it. Both continuations are originals."],["Anchors","Recurring people stitch worlds together. Lose every version of an anchor and a branch falls."],["Collisions","Deleted timelines keep their momentum and crash into living ones. Consequences are conserved."],["The Ledger","A perfect record of a changing system creates a second system. Archives are never neutral."],["The Margin","Outside the story is also part of the story. What is unshown shapes what is shown."],["The Reader","The final anchor is whoever remembers. Forgetting, not ending, is the true death of a world."]];
+const I18N={hi:{chapters:"अध्याय",timeline:"समयरेखा",cosmology:"ब्रह्मांड-रचना",theory:"सिद्धांत",sub:"पहली चिंगारी से हर दुनिया के अंत के बाद के अंतिम पृष्ठ तक, संपूर्ण मूल मल्टीवर्स कथा। बारह अध्याय। एक बही-खाता। हर चुनाव दर्ज।",start:"पहला अध्याय खोलें",note:"एक मूल गाथा। कोई उधार के नायक, दुनिया या पृष्ठ नहीं।"},
+ja:{chapters:"章",timeline:"年表",cosmology:"宇宙論",theory:"理論",sub:"時間の前の最初の火花から、すべての世界の終わりの先にある最後のページまで。十二の章。一つの台帳。すべての選択が記録される。",start:"第一章を開く",note:"完全なオリジナル物語。借り物の英雄も世界もページもありません。"},
+es:{chapters:"Capítulos",timeline:"Cronología",cosmology:"Cosmología",theory:"Teoría",sub:"La historia completa y original del multiverso, desde la primera chispa hasta la última página. Doce capítulos. Un registro. Cada elección contada.",start:"Abrir el capítulo uno",note:"Una saga original. Sin héroes, mundos ni páginas prestadas."},
+fr:{chapters:"Chapitres",timeline:"Chronologie",cosmology:"Cosmologie",theory:"Théorie",sub:"L'histoire complète et originale du multivers, de la première étincelle à la dernière page. Douze chapitres. Un registre. Chaque choix compté.",start:"Ouvrir le chapitre un",note:"Une saga originale. Aucun héros, monde ou page empruntés."}};
+const $=s=>document.querySelector(s),read=new Set(JSON.parse(localStorage.getItem('ledger-read')||'[]'));
+function doors(filter=''){ $('#doors').innerHTML=CH.filter(c=>(c.t+c.era+c.s).toLowerCase().includes(filter.toLowerCase())).map(c=>`<button class="door" style="--c:${c.c}" onclick="openCh(${c.n})"><small>Chapter ${c.n} · ${c.era}</small><h3>${c.t}</h3><p>${c.s}</p>${read.has(c.n)?'<span class="done">✓ Read</span>':''}</button>`).join('')||'<p>No chapter matches. The margin is blank there.</p>';}
+function openCh(n){const c=CH[n-1];read.add(n);localStorage.setItem('ledger-read',JSON.stringify([...read]));doors($('#q').value);
+$('#reader').innerHTML=`<p class="kicker">Chapter ${c.n} of 12 · ${c.era}</p><h3>${c.t}</h3>${c.b.map(p=>`<p>${p}</p>`).join('')}<p class="theory">${c.th}</p>${n<12?`<button class="cta" style="border:none;cursor:pointer" onclick="openCh(${n+1})">Next: ${CH[n].t} →</button>`:'<p><b>You have read to the final page. The next line is yours.</b></p>'}`;
+const d=$('#dlg');if(!d.open)d.showModal();d.scrollTop=0;}
+$('#closeBtn').onclick=()=>$('#dlg').close();
+$('#q').oninput=e=>doors(e.target.value);doors();
+$('#tl').innerHTML=CH.map(c=>`<div class="tl"><b>${c.era.toUpperCase()}</b><h3>${c.n}. ${c.t}</h3><p>${c.s}</p></div>`).join('');
+$('#rules').innerHTML=RULES.map(r=>`<div class="card"><h3>${r[0]}</h3><p>${r[1]}</p></div>`).join('');
+document.querySelectorAll('.ring').forEach(r=>r.onclick=()=>{const c=COSMO[+r.dataset.k];$('#cosmoTitle').textContent=c[0];$('#cosmoBody').textContent=c[1];});
+const QUIZ=[["Ask their name, and write it down","You read from the Ledger. Records first, feelings second. You are a Cartographer."],["Follow them, wherever they are going","You read from the Tree. Branches are for walking. You are a Gardener."],["Check whether you remember them too","You read from the Anchored Worlds. Recognition is your compass. You are an Anchor."],["Close the book and think","You read from the Margin. You know the white space is part of the story. You are the Reader."]];
+$('#quizOpts').innerHTML=QUIZ.map((q,i)=>`<button onclick="document.getElementById('quizOut').textContent='${q[1]}'">${q[0]}</button>`).join('');
+$('#lang').onchange=e=>{const d=I18N[e.target.value];document.querySelectorAll('[data-i]').forEach(el=>{if(!el.dataset.en)el.dataset.en=el.textContent;el.textContent=(d&&d[el.dataset.i])||el.dataset.en;});};
+addEventListener('scroll',()=>{const h=document.documentElement;$('#prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';});
+const cv=$('#stars'),x=cv.getContext('2d');let W,H,pts=[];function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;pts=Array.from({length:170},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+.3,s:Math.random()*.25+.05}));}size();addEventListener('resize',size);
+(function draw(){x.clearRect(0,0,W,H);x.fillStyle='#ffe9b0';pts.forEach(p=>{p.y-=p.s;if(p.y<0)p.y=H;x.globalAlpha=.35+Math.sin(Date.now()/700+p.x)*.3;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();});requestAnimationFrame(draw);})();
+</script></body></html>

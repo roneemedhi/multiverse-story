@@ -1,0 +1,1 @@
+{"name":"multiverse-story","version":"1.0.0","private":true,"description":"The Infinite Ledger, an original twelve-chapter multiverse story website.","scripts":{"start":"npx serve .","test":"node tests/smoke.mjs"}}
