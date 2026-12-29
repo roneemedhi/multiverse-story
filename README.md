@@ -7,6 +7,8 @@ An original multiverse saga in 12 chapters, from the first spark to the final pa
 
 ![The Infinite Ledger multiverse story opening with comic-page panels and chapter doors](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 An original multiverse saga in 12 chapters, from the first spark to the final page.
